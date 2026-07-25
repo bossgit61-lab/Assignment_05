@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Student Management System</h1>
+
+    <button id="darkModeBtn">🌙 Dark Mode</button>
+
+    <br><br>
+
+    <input 
+        type="text" 
+        id="searchInput" 
+        placeholder="Search Student..."
+    >
+
+    <h3 id="studentCounter">
+        Total Students: 0
+    </h3>
+
+    <form id="studentForm">
+
+        <input 
+            type="text" 
+            id="studentName" 
+            placeholder="Student Name"
+        >
+
+        <input 
+            type="number" 
+            id="rollNumber" 
+            placeholder="Roll Number"
+        >
+
+        <input 
+            type="number" 
+            id="age" 
+            placeholder="Age"
+        >
+
+        <input 
+            type="text" 
+            id="course" 
+            placeholder="Course"
+        >
+
+        <input 
+            type="email" 
+            id="email" 
+            placeholder="Email"
+        >
+
+        <button type="submit" id="submitBtn">
+            Add Student
+        </button>
+
+    </form>
+
+    <p id="message"></p>
+
+    <button id="sortAZ">Sort A-Z</button>
+
+    <button id="sortZA">Sort Z-A</button>
+
+    <table>
+
+        <thead>
+
+            <tr>
+                <th>Name</th>
+                <th>Roll No</th>
+                <th>Age</th>
+                <th>Course</th>
+                <th>Email</th>
+                <th>Actions</th>
+            </tr>
+
+        </thead>
+
+        <tbody id="studentTable">
+
+        </tbody>
+
+    </table>
+
+    <p id="emptyMessage">
+        No Students Found
+    </p>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
